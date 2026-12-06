@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #ffffff;
+}
+
+.canvas {
+  position: relative;
+  width: 100vw;
+  height: 56.4vw;
+}
+
+.box1,
+.box2,
+.box3 {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
+}
+.box1 img,
+.box2 img,
+.box3 img {
+  position: absolute;
+  top: -3.3%;
+  width: 105.3vw;
+  height: 106.6%;
+}
+
+.box1 {
+  left: 0vw;
+  width: 50.1vw;
+}
+
+.box2 {
+  left: 50.1vw;
+  width: 14.7vw;
+}
+
+.box3 {
+  left: 64.8vw;
+  width: 35.2vw;
+}
+
+.box1 a,
+.box2 a,
+.box3 a {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.box1 img,
+.box2 img,
+.box3 img {
+  position: absolute;
+  top: -1.7vw;
+  width: 103.6vw;
+  height: 59.8vw;
+  max-width: none;
+  display: block;
+}
+
+.box1 img {
+  left: -26.7vw;
+}
+
+.box2 img {
+  left: -44.4vw;
+}
+
+.box3 img {
+  left: -66.8vw;
+}
+.canvas {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+

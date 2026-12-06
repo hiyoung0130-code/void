@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #dfd4c8;
+  }
+  
+  .canvas-wrapper {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: #dfd4c8;
+    overflow: hidden;
+  }
+  
+
+  .bird-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 19vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 3;
+    cursor: pointer;
+  }
+  
+  .bird-left img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 105vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
+  
+  .bird-top-right {
+    position: absolute;
+    top: 0;
+    left: 19vw;
+    width: 81vw;
+    height: 39vh;
+    overflow: hidden;
+    z-index: 2;
+    cursor: pointer;
+  }
+  
+  .bird-top-right img {
+    position: absolute;
+    top: -2.5vh;
+    left: -20vw;
+    width: 103vw;
+    height: auto;
+    max-width: none;
+  }
+  
+  .bird-bottom-right {
+    position: absolute;
+    top: 39vh;
+    left: 19vw;
+    width: 81vw;
+    height: 61vh;
+    overflow: hidden;
+    z-index: 2;
+    cursor: pointer;
+  }
+  
+  .bird-bottom-right img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 106vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }

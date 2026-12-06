@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #78044d;
+  }
+  
+  .canvas {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: #78044d;
+    overflow: hidden;
+  }
+  
+  .deer-half {
+    position: absolute;
+    top: 0;
+    width: 18vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 3;
+    cursor: pointer;
+  }
+  
+  .deer-left {
+    left: 32.8vw;
+  }
+  
+  .deer-right {
+    left: 49.3vw;
+  }
+  
+  .deer-left img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 118vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
+  
+  .deer-right img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 118vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%) scaleX(-1);
+  }

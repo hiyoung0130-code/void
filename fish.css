@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #161616;
+  }
+  
+  .canvas-wrapper {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color: #161616;
+    overflow: hidden;
+  }
+
+  .octopus {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 52.5vw;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 2;
+  }
+  
+  .octopus img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 102vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
+  
+  .pink-fish {
+    position: absolute;
+    width: 15.9vw;
+    height: 15.8vh;
+    overflow: hidden;
+    z-index: 4;
+    cursor: pointer;
+  }
+  
+  .pink-fish img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 108vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
+  
+  .r1 { top: 0vh; }
+  .r2 { top: 15.7vh; }
+  .r3 { top: 31.4vh; }
+  
+  .c1 { left: 52.5vw; }
+  .c2 { left: 68.3vw; }
+  .c3 { left: 84.1vw; }
+
+  .blue-fish {
+    position: absolute;
+    top: 47vh;
+    width: 23.8vw;
+    height: 53vh;
+    overflow: hidden;
+    z-index: 3;
+    cursor: pointer;
+  }
+  
+  .blue-left {
+    left: 52.5vw;
+  }
+  
+  .blue-right {
+    left: 76.2vw;
+  }
+  
+  .blue-left img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 108vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
+
+  .blue-right img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 108vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%) rotate(180deg);
+  }
