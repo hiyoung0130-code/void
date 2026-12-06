@@ -4,15 +4,19 @@
   box-sizing: border-box;
 }
 
+html,
 body {
-  overflow-x: hidden;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
   background-color: #ffffff;
 }
 
 .canvas {
   position: relative;
   width: 100vw;
-  height: 56.4vw;
+  height: 100vh;
+  overflow: hidden;
 }
 
 .box1,
@@ -22,14 +26,6 @@ body {
   top: 0;
   height: 100%;
   overflow: hidden;
-}
-.box1 img,
-.box2 img,
-.box3 img {
-  position: absolute;
-  top: -3.3%;
-  width: 105.3vw;
-  height: 106.6%;
 }
 
 .box1 {
@@ -59,9 +55,9 @@ body {
 .box2 img,
 .box3 img {
   position: absolute;
-  top: -1.7vw;
+  top: -2%;
   width: 103.6vw;
-  height: 59.8vw;
+  height: 104%;
   max-width: none;
   display: block;
 }
@@ -77,10 +73,3 @@ body {
 .box3 img {
   left: -66.8vw;
 }
-.canvas {
-  position: relative;
-  width: 100vw;
-  height: 100vh;
-  overflow: hidden;
-}
-

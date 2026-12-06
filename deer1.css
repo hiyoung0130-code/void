@@ -12,7 +12,7 @@
     background-color: #78044d;
   }
   
-  .canvas-wrapper {
+  .canvas {
     position: relative;
     width: 100vw;
     height: 100vh;
@@ -20,7 +20,6 @@
     overflow: hidden;
   }
   
-
   .deer-left,
   .deer-right {
     position: absolute;
@@ -50,7 +49,6 @@
     transform: translate(-50%, -50%);
   }
   
-
   .deer-right img {
     position: absolute;
     top: 50%;
@@ -61,13 +59,13 @@
     transform: translate(-50%, -50%) scaleX(-1);
   }
   
-
-.band-center {
+  .band-center {
     position: absolute;
-    top: 36.5vh;
+    top: 50%;
     left: 14vw;
     width: 72vw;
-    height: 20vh;
+    height: 11.5vw;
+    transform: translateY(-68%);
     overflow: hidden;
     z-index: 2;
     cursor: pointer;

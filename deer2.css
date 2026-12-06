@@ -57,3 +57,26 @@
     max-width: none;
     transform: translate(-50%, -50%) scaleX(-1);
   }
+
+  /* 가운데 바: 사슴(105vw 기준)과 동일하게 vw 단위로 비례 축소·확대 */
+.band-center {
+    position: absolute;
+    top: 50%;
+    left: 14vw;
+    width: 72vw;
+    height: 10.5vw;
+    transform: translateY(-65%);
+    overflow: hidden;
+    z-index: 2;
+    cursor: pointer;
+  }
+  
+  .band-center img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 125vw;
+    height: auto;
+    max-width: none;
+    transform: translate(-50%, -50%);
+  }
