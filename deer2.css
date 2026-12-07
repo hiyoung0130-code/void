@@ -16,7 +16,6 @@
     position: relative;
     width: 100vw;
     height: 100vh;
-    background-color: #78044d;
     overflow: hidden;
   }
   
@@ -31,11 +30,11 @@
   }
   
   .deer-left {
-    left: 32.8vw;
+    left: 33.6vw;
   }
   
   .deer-right {
-    left: 49.3vw;
+    left: 48.1vw;
   }
   
   .deer-left img {
@@ -58,7 +57,7 @@
     transform: translate(-50%, -50%) scaleX(-1);
   }
 
-  /* 가운데 바: 사슴(105vw 기준)과 동일하게 vw 단위로 비례 축소·확대 */
+
 .band-center {
     position: absolute;
     top: 50%;

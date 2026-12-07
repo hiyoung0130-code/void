@@ -16,14 +16,13 @@
     position: relative;
     width: 100vw;
     height: 100vh;
-    background-color: #d8e8f8;
     overflow: hidden;
   }
 
   .cow {
     position: absolute;
     top: 4vh;
-    left: 18vw;
+    left: 17vw;
     width: 72vw;
     height: 92vh;
 

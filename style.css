@@ -30,17 +30,20 @@ body {
 
 .box1 {
   left: 0vw;
-  width: 50.1vw;
+  width: 50.2vw;
+  z-index: 1;
 }
 
 .box2 {
-  left: 50.1vw;
-  width: 14.7vw;
+  left: 49.8vw;
+  width: 15vw;
+  z-index: 2;
 }
 
 .box3 {
-  left: 64.8vw;
-  width: 35.2vw;
+  left: 64.7vw;
+  width: 35.4vw;
+  z-index: 3;
 }
 
 .box1 a,
@@ -48,7 +51,7 @@ body {
 .box3 a {
   position: absolute;
   inset: 0;
-  z-index: 2;
+  z-index: 5;
 }
 
 .box1 img,
@@ -67,9 +70,9 @@ body {
 }
 
 .box2 img {
-  left: -44.4vw;
+  left: -44.2vw;
 }
 
 .box3 img {
-  left: -66.8vw;
+  left: -35.2vw;
 }

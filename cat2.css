@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    background-color: #d93848;
   }
   
   html,
@@ -9,14 +10,12 @@
     width: 100%;
     height: 100%;
     overflow: hidden;
-    background-color: #d93848;
   }
   
   .canvas {
     position: relative;
     width: 100vw;
     height: 100vh;
-    background-color: #d93848;
     overflow: hidden;
   }
 
