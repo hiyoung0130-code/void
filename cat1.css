@@ -33,15 +33,7 @@
     z-index: 1;
   }
   
-  .paw {
-    left: 69.5vw;
-    width: 30.5vw;
-    z-index: 2;
-  }
-  
-  /* 고양이와 발자국 링크 영역 모두 활성화 */
-  .cat a,
-  .paw a {
+  .cat a {
     position: absolute;
     inset: 0;
     display: block;
@@ -49,20 +41,46 @@
     cursor: pointer;
   }
   
-  .cat img,
-  .paw img {
+  .cat img {
     position: absolute;
     top: -3.3%;
+    left: 0;
     width: 105.3vw;
     height: 106.6%;
     max-width: none;
     display: block;
   }
   
-  .cat img {
-    left: 0;
+  .paw {
+    left: 69.5vw;
+    width: 30.5vw;
+    background-color: #e32a4d;
+    z-index: 2;
   }
   
-  .paw img {
-    left: -74.5vw;
+  .paw .paw-hit {
+    position: absolute;
+    inset: 0;
+    display: block;
+    z-index: 20;
+    cursor: pointer;
   }
+  
+  .paw-part {
+    position: absolute;
+    width: 25.3%;
+    height: 43.2%;
+    object-fit: fill;
+    display: block;
+    pointer-events: none;
+    z-index: 5;
+  }
+  
+  .part-1 { top: 0%; }
+  .part-2 { top: 43%; }
+  .part-3 { top: 86%; }
+  
+  .c1 { left: 0%; }
+  .c2 { left: 25%; }
+  .c3 { left: 50%; }
+  .c4 { left: 75%; }
