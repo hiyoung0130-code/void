@@ -12,7 +12,7 @@
     background-color: #dfd4c8;
   }
   
-  .canvas-wrapper {
+  .canvas {
     position: relative;
     width: 100vw;
     height: 100vh;
@@ -20,7 +20,7 @@
   }
   
 
-  .bird-left {
+  .left {
     position: absolute;
     top: 0;
     left: 0;
@@ -31,7 +31,7 @@
     cursor: pointer;
   }
   
-  .bird-left img {
+  .left img {
     position: absolute;
     top: 50%;
     left: 51%;
@@ -41,7 +41,7 @@
     transform: translate(-50%, -50%);
   }
   
-  .bird-top-right {
+  .top {
     position: absolute;
     top: 0;
     left: 19vw;
@@ -52,7 +52,7 @@
     cursor: pointer;
   }
   
-  .bird-top-right img {
+  .top img {
     position: absolute;
     top: -2.5vh;
     left: -20vw;
@@ -61,7 +61,7 @@
     max-width: none;
   }
   
-  .bird-bottom-right {
+  .right {
     position: absolute;
     top: 39vh;
     left: 19vw;
@@ -72,7 +72,7 @@
     cursor: pointer;
   }
   
-  .bird-bottom-right img {
+  .right img {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -80,4 +80,94 @@
     height: auto;
     max-width: none;
     transform: translate(-50%, -50%);
+  }
+
+  @media screen and (max-width: 900px) {
+    html,
+    body {
+      width: 100%;
+      height: auto;
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+      background-color: #dfd4c8;
+    }
+  
+    .canvas {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: auto;
+      min-height: 100vh;
+      overflow: visible;
+    }
+  
+    .left {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      padding-top: 24px;
+      overflow: visible;
+      z-index: 3;
+      flex-shrink: 0;
+    }
+  
+    .left img {
+      position: relative;
+      top: 0;
+      left: 50%;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      transform: translateX(-50%);
+      display: block;
+    }
+  
+    .top {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      flex-shrink: 0;
+      z-index: 2;
+      left: -10%;
+    }
+  
+    .top img{
+      position: static;
+      top: auto;
+      left: auto;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      transform: none;
+      display: block;
+    }
+
+    .right {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      flex-shrink: 0;
+      z-index: 2;
+      margin-top: -13vh
+    }
+
+    .right img {
+      position: static;
+      top: auto;
+      left: auto;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      transform: none;
+      display: block;
+    }
   }

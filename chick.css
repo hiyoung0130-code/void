@@ -4,7 +4,13 @@
     box-sizing: border-box;
   }
   
-  html,
+  html{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #d8e8f8;
+  }
+
   body {
     width: 100%;
     height: 100%;
@@ -59,3 +65,94 @@
     height: auto;
     max-width: none;
   }
+
+
+@media screen and (max-width: 900px) {
+  html{
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: #d8e8f8;
+  }
+  
+  body {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: #d8e8f8;
+  }
+  
+  .canvas {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 18vh;
+    padding: 3vh 2vw 8vh;
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  
+  }
+  
+  .cow {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    align-self: center;
+    width: min(98vw, 76vh);
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+    overflow: visible;
+    z-index: 2;
+    flex-shrink: 0;
+    align-self: flex-start;
+    margin-left: -3vw;
+    margin-right: auto;
+    transform: scale(1.2);
+  }
+  
+  .cow img {
+    position: static;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    transform: none;
+    display: block;
+  }
+
+  .chick {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    align-self: center;
+    width: min(56vw, 42vh);
+    height: auto;
+    margin: 0 auto;
+    transform: none;
+    overflow: visible;
+    z-index: 5;
+    flex-shrink: 0;
+  }
+  
+  .chick img {
+    position: static;
+    top: auto;
+    left: auto;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    transform: scale(calc(2.8 + 0.45 * (100vw / 100vh)));
+    transform-origin: left bottom;
+    display: block;
+  }
+}

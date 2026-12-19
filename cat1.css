@@ -4,7 +4,13 @@
     box-sizing: border-box;
   }
   
-  html,
+  html{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #e32a4d;
+  }
+
   body {
     width: 100%;
     height: 100%;
@@ -84,3 +90,101 @@
   .c2 { left: 25%; }
   .c3 { left: 50%; }
   .c4 { left: 75%; }
+
+  @media screen and (max-width: 900px) {
+    html{
+      width: 100%;
+      height: auto;
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+    
+    body {
+      width: 100%;
+      height: auto;
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+  
+    .cats {
+      position: relative;
+      width: 100%;
+      height: auto;
+      min-height: 100vh;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+    }
+  
+    .cat {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: 440px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      z-index: 1;
+      flex-shrink: 0;
+    }
+  
+    .cat a {
+      position: relative;
+      inset: auto;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  
+    .cat img {
+      position: relative;
+      top: 0;
+      left: auto;
+      width: 170%;
+      height: auto;
+      max-width: none;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+      margin-left: 25%;
+    }
+  
+    .paw {
+      position: relative;
+      top: auto;
+      left: auto;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 185px;
+      row-gap: 8px;
+      padding: 8px 4px 24px;
+    }
+  
+    .paw .paw-hit {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 20;
+    }
+  
+    .paw-part {
+      position: static;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      object-fit: contain;
+      pointer-events: none;
+      z-index: 5;
+    }
+  }

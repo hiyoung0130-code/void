@@ -4,12 +4,16 @@
   box-sizing: border-box;
 }
 
-html,
+html{
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
 body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background-color: #ffffff;
 }
 
 .canvas {
@@ -19,43 +23,74 @@ body {
   overflow: hidden;
 }
 
-.box1,
-.box2,
-.box3 {
+.box1 {
   position: absolute;
   top: 0;
   height: 100%;
   overflow: hidden;
-}
-
-.box1 {
   left: 0vw;
   width: 50.2vw;
   z-index: 1;
 }
 
 .box2 {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
   left: 49.8vw;
   width: 15vw;
   z-index: 2;
 }
 
 .box3 {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  overflow: hidden;
   left: 64.7vw;
   width: 35.4vw;
   z-index: 3;
 }
 
-.box1 a,
-.box2 a,
+.box1 a{
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+
+.box2 a{
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+}
+
 .box3 a {
   position: absolute;
   inset: 0;
   z-index: 5;
 }
 
-.box1 img,
-.box2 img,
+.box1 img {
+  position: absolute;
+  top: -2%;
+  width: 103.6vw;
+  height: 104%;
+  max-width: none;
+  display: block;
+  left: -26.7vw;
+}
+
+.box2 img {
+  position: absolute;
+  top: -2%;
+  width: 103.6vw;
+  height: 104%;
+  max-width: none;
+  display: block;
+  left: -44.2vw;
+}
+
 .box3 img {
   position: absolute;
   top: -2%;
@@ -63,16 +98,120 @@ body {
   height: 104%;
   max-width: none;
   display: block;
-}
-
-.box1 img {
-  left: -26.7vw;
-}
-
-.box2 img {
-  left: -44.2vw;
-}
-
-.box3 img {
   left: -35.2vw;
+}
+
+@media screen and (max-width: 900px) {
+  html,
+  body {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+   }
+
+  .canvas {
+    position: static;
+    width: 100% ;
+    height: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+  }
+
+
+  .box1 {
+    position: relative;
+    top: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    z-index: auto;
+    overflow: hidden;
+    background-color: #eb2435;
+  }
+
+
+  .box2 {
+    position: relative;
+    top: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    z-index: auto;
+    overflow: hidden;
+    background-color: #ad2276;
+  }
+
+  .box3 {
+    position: relative;
+    top: auto;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: auto;
+    z-index: auto;
+    overflow: hidden;
+    background-color: #c7e1f7;
+  }
+
+  .box1 a{
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+  }
+
+  .box2 a{
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+  }
+
+  .box3 a {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+  }
+
+  .box1 img {
+    position: relative;
+    top: auto;
+    height: auto;
+    max-width: none;
+    display: block;
+    transform: none;
+    width: 175%;
+    left: -37.5%;
+  }
+
+
+  .box2 img {
+    position: relative;
+    top: auto;
+    width: 320%;
+    height: auto;
+    max-width: none;
+    left: -110%;
+    right: auto;
+    transform: none;
+    display: block;
+  }
+
+
+
+  .box3 img {
+    position: relative;
+    top: auto;
+    height: auto;
+    max-width: none;
+    display: block;
+    transform: none;
+    width: 210%;
+    left: -55%;
+  }
 }

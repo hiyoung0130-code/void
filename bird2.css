@@ -4,7 +4,13 @@
     box-sizing: border-box;
   }
   
-  html,
+  html{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #a9d2fe;
+  }
+
   body {
     width: 100%;
     height: 100%;
@@ -72,3 +78,81 @@
   .c7 { left: 66.6vw; }
   .c8 { left: 77.7vw; }
   .c9 { left: 88.8vw; }
+
+@media screen and (max-width: 900px) {
+  html{
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: #a9d2fe;
+  }
+
+  body {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: #a9d2fe;
+  }
+  
+  .canvas {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+  
+  .mini {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 50%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    overflow: hidden;
+    z-index: 5;
+    flex-shrink: 0;
+  }
+  
+  .mini img {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 900%;
+    height: auto;
+    max-width: none;
+    transform: none;
+    display: block;
+  }
+  
+  .eagle {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    order: 99;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    z-index: 2;
+    flex-shrink: 0;
+  }
+  
+  .eagle img {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    transform: none;
+    display: block;
+  }
+}
