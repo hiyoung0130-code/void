@@ -193,10 +193,10 @@ body {
   .box2 img {
     position: relative;
     top: auto;
-    width: 320%;
+    width: 640%;
     height: auto;
     max-width: none;
-    left: -110%;
+    left: -276%;
     right: auto;
     transform: none;
     display: block;
