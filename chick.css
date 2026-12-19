@@ -104,10 +104,10 @@
   .cow {
     position: relative;
     top: auto;
-    left: auto;
+    left: -68%;
     right: auto;
     align-self: center;
-    width: min(98vw, 76vh);
+    width: 100%;
     height: auto;
     margin: 0 auto;
     transform: none;
@@ -121,10 +121,11 @@
   }
   
   .cow img {
-    position: static;
+    position: relative;
     width: 100%;
     height: auto;
     max-width: 100%;
+    align-self: center;
     transform: none;
     display: block;
   }
